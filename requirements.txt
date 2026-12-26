@@ -1,0 +1,8 @@
+aiogram
+openai
+tzdata
+requests
+flask
+pyngrok
+pillow
+captcha
